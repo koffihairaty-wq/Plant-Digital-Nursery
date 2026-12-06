@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Digital Nursery - Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+<header class="header">
+    <div class="bande-superieure"></div>
+<!-- Menu de navigation -->
+ <nav class="menu-navigation">
+    <a href="index.html" class="logo">
+        <img src="illustrations/images/logo-pdn.png" alt="Logo Plant Digital Nursery">
+    </a>
+    <ul class="menu-liens">
+        <li> <a href="index.html" class="actif" aria-current="page"> Accueil </a> </li>
+        <li> <a href="pepiniere.html"> Pépinière </a> </li>
+        <li> <a href="vue-du-ciel.html"> Vue du ciel </a> </li>
+    </ul>
+</nav>
+</header>
+<main>
+<!-- Section principale -->
+ <section class="hero">
+    <!-- Partie gauche -->
+     <div class="hero-contenu">
+        <h1>Du petit grain au grand poivron!</h1>
+        <p>
+            « Tout commence par une minuscule graine.
+            <br>
+            quelques semaines plus tard, un plant costaud est prêt
+            <br>
+            à conquérir le champ. Ce site raconte toute l'aventure étape par étape. »
+        </p>
+        <img class="hero-semences"
+        src="illustrations/images/semences-poivron.jpg"
+        alt="Semences de poivron">
+    </div>
+    <!-- Partie droite -->
+     <div class="hero-video">
+        <video autoplay muted loop playsinline>
+            <source
+            src="illustrations/videos/fond-accueil-les-etapes.mp4"
+            type="video/mp4">
+        </video>
+    </div>
+</section>
+
+
+<!-- Menu illustré des étapes de la pépinière -->
+<section class="etapes" id="menu-etapes">
+
+    <nav class="menu-etapes" aria-label="Étapes de la pépinière">
+ <!-- Étape 1 : Semence -->
+  <a href="pepiniere.html#semence" class="etape">
+    <img src="illustrations/images/01-semence.png" alt="Semences de poivron"> <span>Semence</span> </a>
+<!-- Étape 2 : Préparation -->
+ <a href="pepiniere.html#preparation" class="etape">
+    <img src="illustrations/images/02-preparation.png" alt="Préparation de la pépinière"><span>Préparation</span> </a>
+    <!-- Étape 3 : Semis --> <a href="pepiniere.html#semis" class="etape">
+        <img src="illustrations/images/03-semis.png" alt="Semis des graines de poivron"> <span>Semis</span> </a>
+<!-- Étape 4 : Germination -->
+ <a href="pepiniere.html#germination" class="etape"> 
+    <img src="illustrations/images/04-germination.png" alt="Germination des graines"> <span>Germination</span> </a>
+<!-- Étape 5 : Croissance -->
+ <a href="pepiniere.html#croissance" class="etape"> 
+    <img src="illustrations/images/05-croissance.png" alt="Croissance des plants de poivron"> <span>Croissance</span> </a>
+<!-- Étape 6 : Repiquage -->
+ <a href="pepiniere.html#repiquage" class="etape">
+    <img src="illustrations/images/06-repiquage.png" alt="Repiquage des plants de poivron"> <span>Repiquage</span> </a>
+</nav>
+</section>
+
+<!-- Section A propos de nous -->
+ <section class="a-propos">
+    <div class="a-propos-contenu">
+<!-- Présentation -->
+ <article class="presentation">
+    <h2>A propos de nous</h2>
+    <p>
+        Nous sommes étudiants à la Digital Farming School.
+        <br> Le matin, on a les mains sur le clavier ;
+                le soir, les mains dans la terre.<br>
+                Agronomes en herbe et développeurs débutants,
+                on a envie de partager avec vous ce qu'on apprend. »
+    </p>
+</article>
+<!-- Formulaire -->
+ <div class="inscription">
+    <h2>rejoignez l'aventure</h2>
+    <form id="formulaire-inscription">
+<div class="champ-formulaire">
+    <label for="nom">Nom</label>
+    <input type="text" id="nom"
+    name="nom" required>
+</div>
+<div class="champ-formulaire">
+    <label for="email">Email</label>
+    <input type="email" id="email"
+    name="email" required>
+</div>
+<button type="submit">
+    Rejoindre
+</button>
+<p id="message-confirmation" role="status"></p>
+</form>
+</div>
+</div>
+<!-- Contacts -->
+ <div class="contacts">
+    <p>
+        <strong>Nos contacts :</strong>
+        +225 00-00-00-00-00 / <a href="mailto:pepinierepoivron@gmail.com"> pepinierepoivron@gmail.com </a>
+    </p>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <nav class="liens-externes"
+    aria-label="Ressources externes">
+    <a href="https://www.dfs.ci/" target="_blank" rel="noopener noreferrer"> Digital Farming School </a>
+    <a href="https://www.gemuese.ch/fr/especes-de-legumes/poivron/ "target="_blank" rel="noopener noreferrer"> légumes suisses </a>
+    <a href="https://www.ocpgroup.ma/ "target="_blank" rel="noopener noreferrer"> OCP </a>
+</nav>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

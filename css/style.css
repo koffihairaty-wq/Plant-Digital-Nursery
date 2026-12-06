@@ -1,0 +1,719 @@
+/* page en générale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* les couleurs de mon site pour rester fidele a mon figma */
+:root {
+    --vert-fonce: #203D34;
+    --vert-sauge: #B2C5B6;
+    --creme: #F5F3E5;
+    --blanc: #FFFFFF;
+}
+/* le header */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+.bande-superieure {
+    height: 40px;
+    background-color: var(--vert-fonce);
+}
+.menu-navigation {
+    height: 80px;
+    background-color: var(--creme);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 5%;
+}
+.logo {
+    position: absolute;
+    top: 5px;
+    left: 5%;
+    z-index: 10;
+}
+.logo img {
+    width: 110px;
+    height: auto;
+    display: block;
+}
+/* Liens de navigation */
+.menu-liens {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+}
+.menu-liens a {
+    text-decoration: none;
+    color: var(--vert-fonce);
+    font-size: 18px;
+    font-weight: bold;
+}
+/* Page actuellement consultée */
+.menu-liens a.actif {
+    border-bottom: 2px solid var(--vert-fonce);
+    padding-bottom: 5px;
+}
+/* Animation des liens */
+.menu-liens a {
+    display: inline-block;
+    transition: transform 0.3s ease,
+    color 0.3s ease;
+}
+.menu-liens a:hover {
+    color: #56894B;
+    transform: translateY(-3px);
+}
+
+/* SECTION PRINCIPALE*/
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 45px 4% 0 2.7%;
+    background-color: var(--blanc);
+}
+.hero-contenu {
+    flex: 0.95;
+    min-width: 0;
+}
+.hero-video {
+    flex: 1;
+    min-width: 0;
+}
+/* Titre principal */
+.hero-contenu h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--vert-fonce);
+    margin-bottom: 60px;
+}
+/* Texte de présentation */
+.hero-contenu p {
+    font-size: 18px;
+    line-height: 2;
+    color: #000000;
+    margin-bottom: 60px;
+}
+/* Image des graines de poivron */
+.hero-semences {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+}
+/* Vidéo de présentation */
+.hero-video video {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    /*object-fit: contain;*/
+    object-fit: cover;
+    display: block;
+}
+/* MENU DES SIX ETAPES */
+.etapes {
+    padding: 60px 4%;
+    background-color: var(--blanc);
+}
+.menu-etapes {
+    display: grid;
+    align-items: flex-end;
+    grid-template-columns: 1fr 1.2fr 1.4fr 1.6fr 1.8fr 2fr;
+    gap: 10px;
+}
+.etape {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--vert-fonce);
+    text-align: center;
+    align-items: center;
+}
+/* Dimensions générales des images */
+.etape img {
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    object-position: bottom;
+}
+
+.etape img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+/* Noms des étapes */
+.etape span {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    display: block;
+}
+/* Transition des étapes */
+.etape {
+    transition: transform 0.3s ease;
+}
+/* Effet au survol */
+.etape:hover {
+    transform: translateY(-10px);
+}
+/* A PROPOS DE NOUS */
+.a-propos {
+    background-color: var(--vert-sauge);
+    padding: 40px 5% 20px;
+}
+.a-propos-contenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+.presentation {
+    flex: 1.5;
+}
+.inscription {
+    flex: 1;
+}
+/* Présentation du projet */
+.presentation h2 {
+    font-size: 28px;
+    color: #000000;
+    text-decoration: underline;
+    margin-bottom: 25px;
+}
+.presentation p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #000000;
+}
+/* Formulaire d'inscription */
+.inscription h2 {
+    font-size: 22px;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 25px;
+}
+.champ-formulaire {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.champ-formulaire label {
+    width: 65px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+}
+.champ-formulaire input {
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+    background-color: #D9D9D9;
+    border: 1px solid #808080;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* Bouton du formulaire */
+.inscription button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 35px;
+    background-color: var(--vert-fonce);
+    color: var(--blanc);
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.inscription button:hover {
+    background-color: #416B50;
+}
+/* Coordonnées */
+.contacts {
+    margin-top: 40px;
+    font-size: 16px;
+    color: #000000;
+}
+
+.contacts a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.contacts a:hover {
+    text-decoration: underline;
+}
+/* Coordonnées */
+.contacts {
+    margin-top: 40px;
+    font-size: 16px;
+    color: #000000;
+}
+
+.contacts a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.contacts a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    background-color: var(--blanc);
+    padding: 30px 5%;
+}
+.liens-externes {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+.liens-externes a {
+    color: var(--vert-fonce);
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+.liens-externes a:hover {
+    color: #56894B;
+}
+/* Message de confirmation du formulaire */
+#message-confirmation {
+    color: var(--vert-fonce);
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* PAGE PEPINIERE */
+
+.page-pepiniere {
+    background-color: #18372E;
+    color: #FFFFFF;
+}
+/* Header de la page pépinière */
+.header-pepiniere .menu-navigation {
+    height: 100px;
+    background-color: #F2EFD9;
+}
+/* Positionnement du logo */
+.header-pepiniere .logo {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.header-pepiniere .logo img {
+    width: 90px;
+}
+/* Contenu principal */
+.contenu-pepiniere {
+    background-color: #18372E;
+    min-height: 100vh;
+}
+/* Navigation des étapes de la pépinière */
+.navigation-etapes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 35px 3%;
+}
+.navigation-etapes a {
+    color: #F2EFD9;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+.navigation-etapes span {
+    color: #F2EFD9;
+    font-size: 25px;
+}
+.navigation-etapes a:hover {
+    color: #B2C5B6;
+    text-decoration: underline;
+}
+/*  DETAILS DES ETAPES */
+
+.groupe-etapes {
+    padding: 40px 5%;
+}
+.etapes-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px;
+}
+.detail-etape {
+    min-width: 0;
+    scroll-margin-top: 30px;
+}
+/* Illustration et titre de chaque etape */
+.illustration-etape {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.illustration-etape img {
+    width: 45%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+.illustration-etape h2 {
+    color: #F2EFD9;
+    font-size: 28px;
+    font-weight: bold;
+}
+/* Textes explicatifs des etapes */
+.detail-etape p {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 1.8;
+}
+/* Capsules video pedagogiques */
+
+.video-pedagogique {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.video-pedagogique video {
+    width: 55%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+    display: block;
+}
+/* Rubrique Le saviez-vous */
+.le-saviez-vous {
+    margin: 70px 0 30px;
+    padding: 0 3%;
+}
+.le-saviez-vous p {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 1.5;
+}
+/* SEMIS ET GERMINATION */
+.groupe-semis-germination {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 40px 3%;
+}
+.groupe-semis-germination .titre-culture {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.groupe-semis-germination .titre-culture img {
+    width: 45%;
+    height: auto;
+    object-fit: contain;
+}
+.groupe-semis-germination .titre-culture h2 {
+    font-size: 30px;
+    color: #F2EFD9;
+}
+.groupe-semis-germination .fiche-culture p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #FFFFFF;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+.groupe-semis-germination .fiche-culture {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.groupe-semis-germination video {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin-top: auto;
+}
+/* CROISSANCE ET REPIQUAGE */
+.groupe-croissance-repiquage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 40px 3%;
+}
+.groupe-croissance-repiquage .fiche-culture {
+    min-width: 0;
+}
+.groupe-croissance-repiquage .titre-culture {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.groupe-croissance-repiquage .titre-culture img {
+    width: 45%;
+    height: auto;
+    object-fit: contain;
+}
+.groupe-croissance-repiquage .titre-culture h2 {
+    font-size: 30px;
+    color: #F2EFD9;
+}
+.groupe-croissance-repiquage .fiche-culture p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #FFFFFF;
+    margin-top: 25px;
+}
+
+/*DERNIERE CAPSULE VIDEO*/
+.video-finale {
+    display: flex;
+    justify-content: center;
+    padding: 20px 3%;
+}
+.video-finale video {
+    width: 50%;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+/* RETOUR AU MENU */
+.retour-menu {
+    display: inline-block;
+    align-self: flex-start;
+    color: #F2EFD9;
+    font-size: 14px;
+    margin-top: 20px;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+.retour-menu:hover {
+    color: var(--vert-sauge);
+}
+
+/* RETOUR A L'ACCUEIL */
+.retour-accueil {
+    padding: 20px 3% 0;
+}
+.retour-accueil a {
+    display: inline-block;
+    background-color: #F2EFD9;
+    color: #18372E;
+    padding: 12px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.retour-accueil a:hover {
+    background-color: var(--vert-sauge);
+}
+/*  PAGE VUE DU CIEL*/
+.page-vue-du-ciel {
+    background-color: #18372E;
+    color: #FFFFFF;
+}
+.header-vue-du-ciel .menu-navigation {
+    height: 100px;
+    background-color: #F2EFD9;
+}
+.header-vue-du-ciel .logo {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.header-vue-du-ciel .logo img {
+    width: 90px;
+}
+.contenu-vue-du-ciel {
+    background-color: #18372E;
+}
+/* Vidéo de présentation */
+.video-drone-capteur {
+    display: flex;
+    justify-content: center;
+}
+.video-drone-capteur video {
+    width: 85%;
+    height: 650px;
+    object-fit: contain;
+    display: block;
+}
+/* Titre de la page */
+.titre-vue-du-ciel {
+    font-size: 24px;
+    color: #F2EFD9;
+    font-weight: bold;
+    text-align: center;
+    padding: 0 3%;
+    margin: 130px 0 100px;
+}
+/* Présentation du drone */
+.section-drone {
+    display: grid;
+    grid-template-columns: 56% 1fr;
+    align-items: center;
+    gap: 25px;
+    padding-left: 2.7%;
+    padding-right: 3%;
+}
+.section-drone img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.section-drone p {
+    font-size: 22px;
+    line-height: 1.4;
+    color: #F2EFD9;
+}
+/* Présentation des capteurs */
+.section-capteurs {
+    display: grid;
+    grid-template-columns: 57% 43%;
+    align-items: center;
+}
+.section-capteurs p {
+    font-size: 22px;
+    line-height: 1.4;
+    color: #F2EFD9;
+    padding: 40px 5%;
+    max-width: 550px;
+}
+.section-capteurs img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* RESPONSIVE DESIGN GENERAL */
+
+img, video, input {
+    max-width: 100%;
+}
+
+body {
+    overflow-wrap: break-word;
+}
+/* TABLETTES */
+@media (max-width: 1024px) {
+    .header .logo img {
+        width: 80px;
+    }
+    .menu-liens {
+        gap: 20px;
+    }
+    main video {
+        height: auto;
+    }
+}
+
+/* TELEPHONES */
+@media (max-width: 768px) {
+    .header .menu-navigation {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+    .header .logo {
+        position: static;
+        transform: none;
+    }
+    .menu-liens,
+    .liens-externes,
+    .navigation-etapes {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero,
+    .a-propos-contenu {
+        flex-direction: column;
+    }
+    .hero-contenu,
+    .hero-video,
+    .presentation,
+    .inscription,
+    main video {
+        width: 100%;
+    }
+    .groupe-semis-germination,
+    .groupe-croissance-repiquage,
+    .section-drone,
+    .section-capteurs {
+        grid-template-columns: 1fr;
+    }
+    .menu-etapes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    main h1 {
+        font-size: 26px;
+    }
+    main h2 {
+        font-size: 22px;
+    }
+    main p {
+        font-size: 16px;
+    }
+}
+
+/* PETITS TELEPHONES*/
+@media (max-width: 480px) {
+    .header .logo img {
+        width: 60px;
+    }
+    .menu-liens a,
+    .navigation-etapes a {
+        font-size: 14px;
+    }
+    .menu-etapes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .liens-externes {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
